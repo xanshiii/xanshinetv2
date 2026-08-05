@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background: #000;
+  color: #e8e8e8;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+body.custom-cursor,
+body.custom-cursor * {
+  cursor: none !important;
+}
+
+@media (pointer: coarse) {
+  body.custom-cursor,
+  body.custom-cursor * {
+    cursor: auto !important;
+  }
+}
+
+::selection {
+  background: rgba(255, 60, 60, 0.35);
+  color: #fff;
+}
+
+@keyframes rgb-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes rgb-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 8px rgba(255, 0, 80, 0.6))
+      drop-shadow(0 0 16px rgba(0, 200, 255, 0.3));
+  }
+  33% {
+    filter: drop-shadow(0 0 10px rgba(0, 255, 120, 0.6))
+      drop-shadow(0 0 18px rgba(255, 0, 200, 0.35));
+  }
+  66% {
+    filter: drop-shadow(0 0 10px rgba(80, 120, 255, 0.6))
+      drop-shadow(0 0 18px rgba(255, 180, 0, 0.35));
+  }
+}
+
+.rgb-text {
+  background: linear-gradient(
+    90deg,
+    #ff0040,
+    #00ffc8,
+    #4080ff,
+    #ff8800,
+    #ff0040
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rgb-shift 6s ease infinite, rgb-glow 6s ease infinite;
+}
+
+.rgb-subscript {
+  font-size: 0.55em;
+  vertical-align: super;
+  opacity: 0.85;
+  letter-spacing: 0.05em;
+}
+
