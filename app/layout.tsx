@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "xanshi.net",
-  description: "A sleek, modern digital presence.",
+  description: "may femboys please visit this site",
 };
 
 export default function RootLayout({
