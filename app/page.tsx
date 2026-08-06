@@ -9,6 +9,7 @@ import { MouseProvider } from "@/components/MouseProvider";
 import NextControl from "@/components/NextControl";
 import Oscilloscope from "@/components/Oscilloscope";
 import StarTrailsBackground from "@/components/StarTrailsBackground";
+import MintCorner from "@/components/MintCorner";
 import SlideContent from "@/components/SlideContent";
 import { contentSlides } from "@/lib/content";
 
@@ -22,6 +23,7 @@ export default function Home() {
 
   return (
     <MouseProvider>
+      <MintCorner />
       <main className="relative flex min-h-screen items-center justify-start overflow-hidden pl-6 sm:pl-10 md:pl-14 lg:pl-20">
         <StarTrailsBackground />
         <FluidCursor />

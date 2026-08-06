@@ -27,14 +27,15 @@ export const contentSlides: ContentSlide[] = [
       "",
     ],
     bullets: [
-      "computers",
-      "knives//balisongs",
-      "keyboards",
-      "gayming",
-      "gwa",
-      "de_nuke",
-      "piracy",
-      "mommy",
+      "Computers",
+      "Knives//Balisongs",
+      "Keyboards",
+      "Gayming",
+      "Gwaaa :33",
+      "Fragmovies",
+      "Piracy",
+      "calling girls mommy",
+      "de_nuke"
     ],
   },
   {
